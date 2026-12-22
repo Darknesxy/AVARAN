@@ -82,7 +82,7 @@ export default function AboutSection() {
           <div className="lg:col-span-7 relative">
             <div className="relative rounded-3xl overflow-hidden border border-white/15 bg-[#080C16] shadow-2xl aspect-[16/10]">
               <img
-                src="/about-avaran.jpg"
+                src={`${import.meta.env.BASE_URL}about-avaran.jpg`}
                 alt="AVARAN Digital Ecosystem and Mission"
                 className="w-full h-full object-cover brightness-105 contrast-105"
               />

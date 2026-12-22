@@ -124,7 +124,7 @@ export default function ProductsSection() {
           <div className="lg:col-span-5">
             <div className="flex items-center gap-4 mb-5">
               <img
-                src="/drishti-logo.jpg"
+                src={`${import.meta.env.BASE_URL}drishti-logo.jpg`}
                 alt="DRISHTI Logo"
                 className="w-16 h-16 rounded-2xl object-cover border border-sky-400/35 shadow-[0_0_25px_rgba(56,189,248,0.28)]"
               />
